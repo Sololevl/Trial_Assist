@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent":"/home/shubhk/trialassist-ingest/agent/chatbot/main.py:graph"
+  },
+  "env": ".env"
+}
